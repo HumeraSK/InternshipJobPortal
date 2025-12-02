@@ -1,0 +1,376 @@
+/* ================= General Page Setup ================= */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f9; /* light neutral background */
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* ================= Container Boxes ================= */
+.container, .center-container, .login-container, .internship-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 30px 40px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* ================= Headings ================= */
+.container h1, .center-container h1, .container h2, .login-container h2, .internship-container h2 {
+    text-align: center;
+    color: #00796b; /* teal */
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+/* ================= Buttons ================= */
+a.btn, .btn, .btn-secondary, input[type="submit"], button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+a.btn, .btn {
+    background-color: #00796b;
+    color: white;
+    margin: 5px;
+}
+
+a.btn:hover, .btn:hover, input[type="submit"]:hover, button:hover {
+    background-color: #004d40;
+    color: white;
+}
+
+.btn-secondary {
+    background-color: #009688;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #004d40;
+    color: white;
+}
+
+/* ================= Forms ================= */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea,
+select,
+input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* ================= Links ================= */
+a {
+    color: #00796b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #004d40;
+}
+
+/* ================= Messages ================= */
+p.success {
+    color: green;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+p.error {
+    color: red;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* ================= Tables ================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+table th, table td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+table th {
+    background-color: #00796b;
+    color: white;
+    font-weight: bold;
+}
+
+table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+table tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* ================= Button Group ================= */
+.button-group {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+/* ================= Specific Page Classes ================= */
+.login-container input[type="submit"],
+.internship-container input[type="submit"] {
+    width: auto;
+    align-self: center;
+}
+
+/* ================= Responsive ================= */
+@media (max-width: 768px) {
+    .container, .center-container, .login-container, .internship-container {
+        padding: 20px;
+        width: 95%;
+    }
+
+    table th, table td {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    input[type="submit"], a.btn, .btn {
+        padding: 8px 12px;
+    }
+}
+
+/* ================= Dashboard Container ================= */
+.dashboard-container {
+    width: 90%;
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px 40px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.dashboard-container h2 {
+    color: #00796b;
+    margin-bottom: 25px;
+    font-size: 26px;
+}
+
+/* ================= Dashboard Buttons ================= */
+.dashboard-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}
+
+.dashboard-buttons a.btn {
+    width: 220px;
+    padding: 12px 0;
+    text-align: center;
+    font-size: 16px;
+    border-radius: 5px;
+    background-color: #00796b;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.dashboard-buttons a.btn-secondary {
+    background-color: #009688;
+}
+
+.dashboard-buttons a.btn-danger {
+    background-color: #d32f2f;
+}
+
+.dashboard-buttons a.btn:hover,
+.dashboard-buttons a.btn-secondary:hover,
+.dashboard-buttons a.btn-danger:hover {
+    opacity: 0.9;
+}
+
+
+/* ================= Admin Dashboard Buttons ================= */
+.dashboard-buttons a.btn {
+    width: 220px;
+    padding: 12px 0;
+    text-align: center;
+    font-size: 16px;
+    border-radius: 5px;
+    background-color: #00796b; /* primary teal */
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+    margin-bottom: 10px;
+}
+
+.dashboard-buttons a.btn-secondary {
+    background-color: #009688; /* secondary teal */
+}
+
+.dashboard-buttons a.btn-danger {
+    background-color: #d32f2f; /* logout red */
+}
+
+.dashboard-buttons a.btn:hover,
+.dashboard-buttons a.btn-secondary:hover,
+.dashboard-buttons a.btn-danger:hover {
+    opacity: 0.9;
+}
+
+
+/* ================= Applications Table ================= */
+.applications-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.applications-table th,
+.applications-table td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.applications-table th {
+    background-color: #00796b;
+    color: white;
+    font-weight: bold;
+}
+
+.applications-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.applications-table tr:hover {
+    background-color: #e0f2f1;
+}
+
+.status {
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: white;
+}
+
+.status.pending {
+    background-color: #fbc02d; /* yellow */
+}
+
+.status.approved {
+    background-color: #388e3c; /* green */
+}
+
+.status.rejected {
+    background-color: #d32f2f; /* red */
+}
+
+/* ================= Status Form ================= */
+.status-form {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: center;
+}
+
+.status-form select {
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.status-form input[type="submit"] {
+    padding: 6px 12px;
+    border-radius: 5px;
+    background-color: #00796b;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.status-form input[type="submit"]:hover {
+    background-color: #004d40;
+}
+
+
+
+/* ================= Internship Form ================= */
+.internship-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.internship-container input[type="text"],
+.internship-container textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.internship-container textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.internship-container input[type="submit"] {
+    width: 150px;
+    align-self: center;
+    background-color: #00796b;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 0;
+    transition: 0.3s;
+}
+
+.internship-container input[type="submit"]:hover {
+    background-color: #004d40;
+}
+
+/* ================= Messages ================= */
+.internship-container p.success,
+.internship-container p.error {
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
