@@ -82,6 +82,7 @@ CREATE TABLE internships (
 
 -- Add sample admin
 INSERT INTO users(name,email,password,role) VALUES('Admin','admin@jobportal.com','admin123','admin');
+```
 
 ### Technology Stack
 
